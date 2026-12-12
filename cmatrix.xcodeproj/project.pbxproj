@@ -10,9 +10,33 @@
 		A7DEB8942EA3C9FB00DF16C1 /* cmatrix.saver */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = cmatrix.saver; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A7DEB8A02EA3CA4600DF16C1 /* Exceptions for "cmatrix" folder in "cmatrix" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				cmatrix.swift,
+			);
+			target = A7DEB8932EA3C9FB00DF16C1 /* cmatrix */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		A7DEB8A12EA3CA4600DF16C1 /* Exceptions for "cmatrix" folder in "Headers" phase from "cmatrix" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = A7DEB88F2EA3C9FB00DF16C1 /* Headers */;
+			membershipExceptions = (
+				cmatrix.swift,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A7DEB8962EA3C9FB00DF16C1 /* cmatrix */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A7DEB8A02EA3CA4600DF16C1 /* Exceptions for "cmatrix" folder in "cmatrix" target */,
+				A7DEB8A12EA3CA4600DF16C1 /* Exceptions for "cmatrix" folder in "Headers" phase from "cmatrix" target */,
+			);
 			path = cmatrix;
 			sourceTree = "<group>";
 		};
@@ -260,9 +284,11 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = C2HN547N49;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = cmatrix;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				INFOPLIST_KEY_NSPrincipalClass = cmatrixView;
+				INFOPLIST_KEY_NSPrincipalClass = cmatrix.cmatrixScreensaver;
 				INSTALL_PATH = "$(HOME)/Library/Screen Savers";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = omeriadon.cmatrix;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -280,9 +306,11 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = C2HN547N49;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = cmatrix;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				INFOPLIST_KEY_NSPrincipalClass = cmatrixView;
+				INFOPLIST_KEY_NSPrincipalClass = cmatrix.cmatrixScreensaver;
 				INSTALL_PATH = "$(HOME)/Library/Screen Savers";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = omeriadon.cmatrix;
 				PRODUCT_NAME = "$(TARGET_NAME)";
